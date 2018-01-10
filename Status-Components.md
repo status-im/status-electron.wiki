@@ -12,4 +12,4 @@ i18n|i18n `react-native-i18n`|I18nManager`TBD` `react-native-web`|i18n ???`react
 status-go|Status `react-native-status`|status-go `status-nodejs`|??? ???`react-native-desktop`
 DB*|realm `realm`|localStorage `web`|realm ???`react-native-desktop`
 
-* - we want to get rid of realm on mobile, because we don't use how it was meant for, so it would be good to find solution for both desktop and mobile
+* we want to get rid of realm on mobile, because we don't use how it was meant for, so it would be good to find solution for both desktop and mobile
