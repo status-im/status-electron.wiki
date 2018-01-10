@@ -4,8 +4,8 @@ Container|View `react-native`|View `react-native-web`|View `react-native-desktop
 Label|Text `react-native`|Text `react-native-web`|Text `react-native-desktop`
 Image|Image `react-native`|Image `react-native-web`|Image `react-native-desktop`
 TextInput|TextInput `react-native`|TextInput `react-native-web`|TextInput `react-native-desktop`
-ScrollContainer|ScrollView `react-native`|ScrollView `react-native-web`|ScrollView `react-native-desktop`
-TouchableContainer|TouchableHighlight `react-native`|TouchableOpacity `react-native-web`|TouchableHighlight `react-native-desktop`
+Scroll|ScrollView `react-native`|ScrollView `react-native-web`|ScrollView `react-native-desktop`
+Touchable|TouchableHighlight `react-native`|TouchableOpacity `react-native-web`|TouchableHighlight `react-native-desktop`
 List|FlatList `react-native`|div `web`|FlatList `react-native-desktop`
 SVG|svg `react-native-svg`|svg `web`|svg ???`react-native-desktop`
 i18n|i18n `react-native-i18n`|I18nManager`TBD` `react-native-web`|i18n ???`react-native-desktop`
