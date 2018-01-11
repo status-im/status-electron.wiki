@@ -8,7 +8,7 @@ Scroll|ScrollView<br /> `react-native`|ScrollView<br /> `react-native-web`|Scrol
 Touchable|TouchableHighlight <br />`react-native`|TouchableOpacity <br />`react-native-web`|TouchableHighlight <br />`react-native-desktop`
 List|FlatList <br />`react-native`|div <br />`web`|FlatList <br />`react-native-desktop`
 SVG|svg <br />`react-native-svg`|svg <br />`web`|Image <br />`react-native-desktop`
-i18n|i18n <br />`react-native-i18n`|I18nManager`TBD`<br /> `react-native-web`|i18n <br />???`react-native-desktop`
+i18n|i18n <br />`react-native-i18n`|I18nManager`TBD`<br /> `react-native-web`|i18n <br />`status-im/react-native-i18n`
 status-go|Status <br />`react-native-status`|status-go<br /> `status-nodejs`|???<br /> ???`react-native-desktop`
 DB*|realm <br />`realm`|localStorage <br />`web`|realm <br />???`react-native-desktop`
 
