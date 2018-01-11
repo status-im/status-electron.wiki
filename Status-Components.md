@@ -3,7 +3,7 @@ Component|Mobile|Electron|QT
 Container|View <br />`react-native`|View<br /> `react-native-web`|View<br /> `react-native-desktop`
 Label|Text <br />`react-native`|Text <br />`react-native-web`|Text <br />`react-native-desktop`
 Image|Image <br />`react-native`|Image <br />`react-native-web`|Image <br />`react-native-desktop`
-TextInput|TextInput <br />`react-native`|TextInput <br />`react-native-web`|TextInput <br />`react-native-desktop`
+InputField|TextInput <br />`react-native`|TextInput <br />`react-native-web`|TextInput <br />`react-native-desktop`
 Scroll|ScrollView<br /> `react-native`|ScrollView<br /> `react-native-web`|ScrollView <br />`react-native-desktop`
 Touchable|TouchableHighlight <br />`react-native`|TouchableOpacity <br />`react-native-web`|TouchableHighlight <br />`react-native-desktop`
 List|FlatList <br />`react-native`|div <br />`web`|FlatList <br />`react-native-desktop`
